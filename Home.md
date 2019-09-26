@@ -1,4 +1,4 @@
-# Welcome to the Let-s-Walk wiki!
+# Welcome to the Let's Walk! wiki!
 
 ## The Problem
 One of the largest reasons for absences in the Trenton and Mercer county school districts is a lack of transportation for the children and the fact that many parents do not want their child walking alone or trust others to walk with their child. This is a problem since busing is not provided to students within “walking distance” of the school due to money/time constraints. Children who are habitually tardy/absent from school perform worse than their peers who are not, and according to a study by Advocates for Children of New Jersey, 32% of Trenton public school students are chronically absent. 
