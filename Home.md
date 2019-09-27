@@ -17,4 +17,4 @@ Other major stakeholders include parents, children, and volunteers. These groups
 ## Existing Systems to Solve The Problem
 Some existing systems that exist and help this problem are the walking school bus, safe corridors, and find my friends. Let’s Walk! differs from these other systems by integrating its concepts into one. Let’s Walk! is building upon the already walking school bus system by using its idea in a website. The team acknowledges the safe corridor system, and although it will not be directly implemented into the website, the webpage will have a page to display all the safe corridors in the area. The website does not use the concept of gps tracking like find my friends, because the team is concerned about the security risks of tracking children. However, parents are able to track when their child has been picked up and dropped off at school.
 
-![](file:///Users/linhngo/Desktop/Screen%20Shot%202019-09-26%20at%208.32.18%20PM.png)
+///Users/linhngo/Desktop/Screen%20Shot%202019-09-26%20at%208.32.18%20PM.png
