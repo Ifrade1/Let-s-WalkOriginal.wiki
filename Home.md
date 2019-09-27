@@ -17,5 +17,13 @@ Other major stakeholders include parents, children, and volunteers. These groups
 ## Existing Systems to Solve The Problem
 Some existing systems that exist and help this problem are the walking school bus, safe corridors, and find my friends. Let’s Walk! differs from these other systems by integrating its concepts into one. Let’s Walk! is building upon the already walking school bus system by using its idea in a website. The team acknowledges the safe corridor system, and although it will not be directly implemented into the website, the webpage will have a page to display all the safe corridors in the area. The website does not use the concept of gps tracking like find my friends, because the team is concerned about the security risks of tracking children. However, parents are able to track when their child has been picked up and dropped off at school.
 
+##Technologies and Concepts for Our Team to Learn
+The team needs to learn how to use Ruby and Ruby on Rails for website development. Every member will need to begin to learn the basic tools and concepts of Rails in conjunction with the modeling and design stages of the engineering process. In addition, the team will need to learn how to develop a website that has good aesthetics and flow. The team will also need to learn how to wrap their webpage to be user friendly in a mobile browser. These two concepts can be learned during the implementation stages of the development process.
+
+##Use-Case Diagram
+
+
+The team’s first prototype will include a page where people will be able to sign up to be a volunteer. Then the school administration should verify the identity of the volunteer before allowing that person to participate in the walking school bus program. The school will also assign each volunteer pick up locations that they will be responsible for. The parents will be able to view the volunteers’ profiles and sign their child up to participate in the program. The volunteer will view where to pick up the children and be able to check them into and off of the walking school bus. The parent will be able to view if their child has been picked up and dropped off. The team also hopes to implement a “trip counter” that keeps track of how many times a volunteer has participated. Also the parents can give the volunteers little badges that show approval for the volunteer. An element that could be implemented later on is a notification system for the parents about the location of their child. Something beyond the scope of the semester would be SMS notification system.
+
 ![](https:raw//github.com/Ifrade1/Let-s-Walk.git/master/docs/use_case.png)
 [[https://github.com/Ifrade1/Let-s-Walk.git/blob/master/docs/use_case_small.png|alt=use_case_small]]
